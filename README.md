@@ -1,5 +1,4 @@
-# codecity---AI
-Final Year BTech Student | Major project | codecity-AI | python | java 
+
 # CodeCity AI | Ultimate
 
 CSE major project: visual software architecture exploration with local static source analysis. No uploaded code is sent to a server, and no input code is executed.
